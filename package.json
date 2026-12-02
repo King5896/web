@@ -1,0 +1,1 @@
+{"description":"SMART SECURITY PATROL MANAGEMENT SYSTEM - standalone publishable Node.js app","engines":{"node":">=18"},"main":"server.js","name":"smart-security-patrol-management-system","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
